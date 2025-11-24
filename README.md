@@ -13,34 +13,6 @@ Sistema Desktop completo desenvolvido em Java utilizando **Swing**, **AWT** e **
 - **JDBC** - Conexão com banco de dados
 - **PreparedStatement** - Proteção contra SQL Injection
 
-## Estrutura do Projeto
-
-\`\`\`
-sistema_loja/
-├── src/
-│   ├── App.java                 # Ponto de entrada principal da aplicação
-│   ├── conexao/
-│   │   └── Conexao.java          # Singleton para gerenciar conexão MySQL
-│   ├── modelo/
-│   │   ├── Usuario.java          # Classe modelo de Usuário
-│   │   ├── Cliente.java          # Classe modelo de Cliente
-│   │   └── Pedido.java           # Classe modelo de Pedido
-│   ├── dao/
-│   │   ├── UsuarioDAO.java       # CRUD de Usuários
-│   │   ├── ClienteDAO.java       # CRUD de Clientes
-│   │   └── PedidoDAO.java        # CRUD de Pedidos
-│   └── tela/
-│       ├── TelaPrincipal.java    # Janela principal com controle de visibilidade
-│       ├── DialogLogin.java      # Dialog modal de login
-│       ├── DialogUsuario.java    # Dialog para cadastro de usuários
-│       ├── DialogCliente.java    # Dialog para cadastro de clientes
-│       └── DialogPedido.java     # Dialog para cadastro de pedidos
-├── scripts/
-│   └── 01_criar_banco_dados.sql  # Script SQL para criar banco e tabelas
-├── bin/                           # Arquivos compilados (.class)
-└── README.md                      # Este arquivo
-\`\`\`
-
 ## GUIA DE INICIALIZAÇÃO - PASSO A PASSO
 
 ### PRÉ-REQUISITOS
